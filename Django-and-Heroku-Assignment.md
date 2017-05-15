@@ -1,19 +1,18 @@
-Order of operation for application:
-
-1. Create a html file for the webpage, css for design, and javascript for functionality.
+### 1. Create a html file for the webpage, css for design, and javascript for functionality.
 TIP: Get the webapp working locally using a ide such as brackets to see live site before staring Django part.
-- Remember when implementing the google maps part you need the api key which you can get from https://developers.google.com/maps/documentation/javascript/get-api-key
+Remember when implementing the google maps part you need the api key which you can get from [here](https://developers.google.com/maps/documentation/javascript/get-api-key)
 
-2. Create a Django app with the existing working app above.
-TIP: You can follow this tutorial I found on youtube (https://www.youtube.com/playlist?list=PLQVvvaa0QuDeA05ZouE4OzDYLHY-XH-Nd)
+### 2. Create a Django app with the existing working app above.
+TIP: You can follow [this](https://www.youtube.com/playlist?list=PLQVvvaa0QuDeA05ZouE4OzDYLHY-XH-Nd) tutorial I found on youtube 
 - Make sure all Python and Django versions are up to date.
 - (Urls.py is different in Django 1.10)
 
-3. Create the heroku app once you can locally deploy with Django
+### 3. Create the heroku app once you can locally deploy with Django
 Basically you will need to create 3 main files.
 - /requirements.txt
 - /runtime.txt
 - /Procfile
+
 Here are some good guides:
 -https://devcenter.heroku.com/articles/deploying-python
 -https://devcenter.heroku.com/articles/django-app-configuration

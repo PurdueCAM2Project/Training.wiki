@@ -1,14 +1,43 @@
-### 1. Create a html file for the webpage, css for design, and javascript for functionality.
+## 0. Setup: Install a virtual environment to develop with Django and Heroku.
+### Installing Dependencies: 
+`sudo apt-get install`
+* python-dev 
+* libpq-dev 
+* python3-pip 
+* python3-venv
+
+### Creating Virtual Environment 
+Create venv:
+
+     python3 –m venv venv
+
+Start virtualenv
+
+     source venv/bin/activate
+
+Upgrade pip:
+
+     (venv)$ pip install --upgrade pip
+
+Install packages:
+
+     (venv)$ pip install –r requirements.txt
+
+Check Django Version:
+
+     (venv)$ which django-admin.py
+
+## 1. Create a html file for the webpage, css for design, and javascript for functionality.
 TIP: Get the webapp working locally using a IDE such as [Brackets](http://brackets.io/) to see the live site before staring Django the part.
 Remember when implementing the google maps part you need the api key which you can get from [here](https://developers.google.com/maps/documentation/javascript/get-api-key)
 
-### 2. Create a Django app with the existing working app above.
+## 2. Create a Django app with the existing working app above.
 TIP: You can follow [this](https://www.youtube.com/playlist?list=PLQVvvaa0QuDeA05ZouE4OzDYLHY-XH-Nd) tutorial found on Youtube.
 
 - Make sure all Python and Django versions are up to date.
 - (Urls.py is different in Django 1.10)
 
-### 3. Create the Heroku app once you can locally deploy with Django
+## 3. Create the Heroku app once you can locally deploy with Django
 Basically you will need to create 3 main files.
 - /requirements.txt
 - /runtime.txt

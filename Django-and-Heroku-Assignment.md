@@ -21,7 +21,7 @@ Upgrade pip:
 
 Install packages:
 
-     (venv)$ pip install –r requirements.txt
+     (venv)$ pip install django
 
 Check Django Version:
 

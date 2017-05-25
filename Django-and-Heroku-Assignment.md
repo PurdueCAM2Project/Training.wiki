@@ -31,6 +31,8 @@ Check Django Version:
 TIP: Get the webapp working locally using a IDE such as [Brackets](http://brackets.io/) to see the live site before staring Django the part.
 Remember when implementing the google maps part you need the api key which you can get from [here](https://developers.google.com/maps/documentation/javascript/get-api-key)
 
+Once you're finished, the webpage should look similar to [this demo] (https://djangodemo1.herokuapp.com/)
+
 ## 2. Create a Django app with the existing working app above.
 TIP: You can follow [this](https://www.youtube.com/playlist?list=PLQVvvaa0QuDeA05ZouE4OzDYLHY-XH-Nd) tutorial found on Youtube.
 

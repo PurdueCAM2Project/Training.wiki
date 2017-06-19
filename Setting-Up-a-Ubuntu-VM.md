@@ -1,6 +1,6 @@
 # VirtualBox
 1. [Download](https://www.virtualbox.org/wiki/Downloads) and Install VirtualBox for your system.
-2. Download a distribution of ([Ubuntu](https://www.ubuntu.com/download/desktop)). ([MATE](https://ubuntu-mate.org/download/)) ([Ubuntu](https://www.ubuntu.com/download))
+2. Download a distribution of [Ubuntu](https://www.ubuntu.com/download/desktop). ([MATE](https://ubuntu-mate.org/download/)) ([Ubuntu](https://www.ubuntu.com/download))
 
 3. Select "New" 
 

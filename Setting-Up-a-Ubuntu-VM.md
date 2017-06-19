@@ -27,7 +27,8 @@
 
 <img src="https://cloud.githubusercontent.com/assets/9061978/26078660/351096aa-398e-11e7-8b7b-1404b7d37f7b.png" height="300">
 
-9. IMPORTANT: The following setting cannot be easily changed later. Choose how much space to allocate for the virtual machine hard drive. This will create a file (or group of files) on the host computer the size of the hard drive.
+9. IMPORTANT: The following setting cannot be easily changed later. 
+Choose how much space to allocate for the virtual machine hard drive. This will create a file (or group of files) on the host computer the size of the hard drive.
 You would need a storage space of about 30-50GB on the linux Virtual machine(depending on your machine's harddrive), for Dr. Lu's lab work. If you're on the database team, consult your teamlead/Ryan, as they might usually need more storage.
 <img src="https://cloud.githubusercontent.com/assets/9061978/26078663/351693e8-398e-11e7-9467-737857762b6c.png" height="300">
 

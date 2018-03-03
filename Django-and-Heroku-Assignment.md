@@ -1,12 +1,12 @@
 ## 0. Setup: Install a virtual environment to develop with Django and Heroku.
-### Installing Dependencies: 
+### Installing Dependencies:
 `sudo apt-get install`
-* python-dev 
-* libpq-dev 
-* python3-pip 
+* python-dev
+* libpq-dev
+* python3-pip
 * python3-venv
 
-### Creating Virtual Environment 
+### Creating Virtual Environment
 Create venv:
 
      python3 –m venv venv
@@ -60,4 +60,12 @@ Problems I ran into:
 
   - Fix: Check the wgsi file and make sure all dependencies are also installed.
 
-- Heroku app was not deploying. Forgot to install whitenoise and caused a error. Errors will prevent you from deploying. 
+- Heroku app was not deploying. Forgot to install whitenoise and caused a error. Errors will prevent you from deploying.
+
+#### Django and Heroku deployment configuration guide
+---
+NOTE: If you successfully deploy to heroku, you may ignore this section. Many new members might have problems with the deployment to heroku. So, this is a guide to help you figure out what is wrong with your deployment settings.
+
+Deployment challenges:
+
+You need to focus on how your files are organized

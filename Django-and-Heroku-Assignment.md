@@ -66,6 +66,19 @@ Problems I ran into:
 ---
 NOTE: If you successfully deploy to heroku, you may ignore this section. Many new members might have problems with the deployment to heroku. So, this is a guide to help you figure out what is wrong with your deployment settings.
 
+This guide was developed based on [this youtube video](https://www.youtube.com/watch?v=8Qcqh0jl5YU&t=490s) and [Heroku documentation](https://devcenter.heroku.com/articles/deploying-python#deployment-of-python-applications).
+
 Deployment challenges:
 
-You need to focus on how your files are organized
+You need to focus on how your files are organized and how you are routing to each of the necessary files in your `settings.py`
+
+##### 1. Log in to heroku
+to log in simply
+```
+heroku login: <your Heroku user name>
+```
+
+to specify the name of your app. your app will be created under *your_app_name.herokuapp.com*
+```
+heroku create: <your_app_name>
+```

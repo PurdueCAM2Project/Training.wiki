@@ -356,14 +356,14 @@ this will help you understand structure within the `settings.py` of Django confi
 
     Django HTTP host header:
 
-      This is where you define the domain and hosts for you to have access to the app. even when you're testing locally, you still need to define it as a `string` type. an example would be as follows,
-      ```
-  ALLOWED_HOSTS = [
-        'time-map7-1.herokuapp.com',
-        '127.0.0.1',
-        'localhost'
-  ]
-  ```
+    This is where you define the domain and hosts for you to have access to the app. even when you're testing locally, you still need to define it as a `string` type. an example would be as follows,
+    ```
+    ALLOWED_HOSTS = [
+      'time-map7-1.herokuapp.com',
+      '127.0.0.1',
+      'localhost'
+      ]
+    ```
 
     Potential problem that needs attention:
     - Host header poisoning security issue - issue raised in 2013 - (new members can ignore this part for now).

@@ -264,7 +264,7 @@ virtualenv env
 ```
 a `venv` is created in your _current directory_
 
-purpose: this virtual environment is used to isolate your environment when installing python modules. without this venv, you will install all python modules (can be identified as a long list in the `requirements.txt` file after you do the installation). with this venv, you basically install just the necessary modules. too many unnecessary modules might cause errors because Heroku will pull all the modules specified in `requirements.txt`. NOT A GOOD THING TO DO :(
+purpose: this virtual environment is used to isolate your environment when installing python modules. without this venv, you will install all python modules (can be identified as a long list in the `requirements.txt` file after you do the installation). with this venv, you basically install just the necessary modules. too many unnecessary modules might cause errors because Heroku will pull all the modules specified in `requirements.txt`. NOT RECOMMENDED.
 
 ##### 4. Enter virtual environment mode
 ```
@@ -351,7 +351,7 @@ this will help you understand structure within the `settings.py` of Django confi
       However, it's imperative that you understand this is where you set whether your code could be access from client side or not. it is recommended that you set it to `false` so that your code is not exposed to the public, compromising your app security. Some claimed that it had been an issue so for now you can set it to `true`. [This is still subjected to changes].
 
       Potential problems:
-      - try leaving the default state did not work? try doing the opposite. if what you got was `DEBUG = true`, try switching it to false. and remember to take not of this changes so that you know the default skeleton configuration that was given to you.
+      - try leaving the default state did not work? try doing the opposite. if what you got was `DEBUG = true`, try switching it to false. and remember to take note of the changes you make so that you know what the default skeleton configuration had initially.
 2. `ALLOWED_HOSTS = []`
 
     Django HTTP host header:

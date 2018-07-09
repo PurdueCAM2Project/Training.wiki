@@ -1,6 +1,6 @@
 # WebUI team developing history summary
 Read the following link in detail to understand the work has been done and the plans for the future of WebUI team. 
-https://docs.google.com/document/d/1PSw2Vx8fuQjnxWGf70Zro-8MIPzSK1zYLkr_un_tEBw/edit?usp=sharing
+<br>https://docs.google.com/document/d/1PSw2Vx8fuQjnxWGf70Zro-8MIPzSK1zYLkr_un_tEBw/edit?usp=sharing
 
 # Setup
 Setup: Install a virtual environment to develop with Django and Heroku. <br>

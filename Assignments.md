@@ -1,3 +1,7 @@
+#WebUI team developing history summary
+Read the following link in detail to understand the work has been done and the plans for the future of WebUI team. 
+https://docs.google.com/document/d/1PSw2Vx8fuQjnxWGf70Zro-8MIPzSK1zYLkr_un_tEBw/edit?usp=sharing
+
 # Setup
 Setup: Install a virtual environment to develop with Django and Heroku. <br>
 Note: This is an important habit as a programmer for future reference since the system envirnment can be different and complicated in most cases. E.g. MacOS doesn't give user the re-write authority of some system root files for security sake, which includes initial python version that creates problems when downloading dependencies.  

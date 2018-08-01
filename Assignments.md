@@ -1,5 +1,5 @@
 # WebUI team developing history summary
-Read the following link in detail to understand the work has been done and the plans for the future of WebUI team. 
+Read the following link in detail to understand the work has been done and the plans for the future of WebUI team.
 <br>https://docs.google.com/document/d/1PSw2Vx8fuQjnxWGf70Zro-8MIPzSK1zYLkr_un_tEBw/edit?usp=sharing
 
 # Setup
@@ -7,7 +7,7 @@ Setup: Install a virtual environment to develop with Django and Heroku. <br>
 Note: This is an important habit as a programmer for future reference since the system envirnment can be different and complicated in most cases. E.g. MacOS doesn't give user the re-write authority of some system root files for security sake, which includes initial python version that creates problems when downloading dependencies.  
 
 ### Installing Dependencies:
-Note: Check the versions of dependencies installed in your environment first. There's no need to reinstall dependency files if yours have been updated to latest version. 
+Note: Check the versions of dependencies installed in your environment first. There's no need to reinstall dependency files if yours have been updated to latest version.
 
 (for Windows) <br>
 `sudo apt-get install`  
@@ -49,11 +49,11 @@ Once you're finished, the webpage should look similar to [this demo](https://dja
 
 ## 2. Create a Django app with the existing working app above.
 TIP: You can follow [this](https://www.youtube.com/playlist?list=PLQVvvaa0QuDeA05ZouE4OzDYLHY-XH-Nd) tutorial found on Youtube. <br>
-Note: Only the episode 1-3 have the knowledge that would be required to complete the training process. They are really good resources for beginners getting familliar with django web development so watch them carefully. 
+Note: Only the episode 1-3 have the knowledge that would be required to complete the training process. They are really good resources for beginners getting familliar with django web development so watch them carefully.
 
 
 - Make sure all Python and Django versions are up to date.
-- Urls.py is different in Django 1.10. 
+- Urls.py is different in Django 1.10.
 
 ## 3. Create the Heroku app once you can locally deploy with Django
 Basically you will need to create 3 main files.
@@ -80,10 +80,10 @@ Problems occurred in the past:
 
   - Fix: Check the wgsi file and make sure all dependencies are also installed.
 - Showing lack of environment variables when deploying on Heroku.   
-  - Fix: Ask your team leader for related information. 
+  - Fix: Ask your team leader for related information.
 
 - Heroku app was not deploying. Forgot to install whitenoise and caused a error. Errors will prevent you from deploying.
-- Read/watch through the provided resources in details. Patience is vital at the beginning stage. 
+- Read/watch through the provided resources in details. Patience is vital at the beginning stage.
 
 &nbsp;
 &nbsp;
@@ -106,14 +106,17 @@ Useful tools: [postman API development environment](https://www.getpostman.com/)
 &nbsp; &nbsp; &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;
  &nbsp; the postman is a very useful tool to test the response of an API.
 
- # III. Travis CI integration
+ # III. Travis CI integration and deployment
  coming soon...
 
- # IV. API authentication
+ # IV. Model - Databases
  coming soon...
 
- # V. Data encoding and decoding in Django project
+ # V. API authentication
  coming soon...
 
- # VI. Development workflow in Git
+ # VI. Data encoding and decoding in Django project
+ coming soon...
+
+ # VII. Development workflow in Git
  coming soon...

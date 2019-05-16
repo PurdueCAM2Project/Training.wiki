@@ -9,7 +9,7 @@ Note: This is an important habit as a programmer for future reference since the 
 ### Installing Dependencies:
 Note: Check the versions of dependencies installed in your environment first. There's no need to reinstall dependency files if yours have been updated to latest version.
 
-(for Windows) <br>
+(for Linux) <br>
 `sudo apt-get install`  
 (for MacOS) <br>
 `Install them one by one e.g. 'pip install django'`
